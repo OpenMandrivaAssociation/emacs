@@ -19,6 +19,7 @@ Patch2:		emacs-30.1-systemd-unit-dir.patch
 Patch101:	emacs-28.2-version.patch
 Patch111:	emacs-29.2-ispell-dictionaries-list-iso-8859-15.patch
 Patch115:	emacs-30.1-lzma-support.patch
+Patch116:	emacs-30.2-tree-sitter-0.26-compat.patch
 
 BuildRequires:	autoconf
 BuildRequires:	automake
