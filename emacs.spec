@@ -2,7 +2,7 @@ Summary:	GNU Emacs text editor with X11 support
 
 Name:		emacs
 Version:	30.2
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		Editors
 Url:		https://www.gnu.org/software/emacs/
@@ -49,7 +49,7 @@ BuildRequires:	pkgconfig(x11)
 #BuildRequires:	pkgconfig(xft)
 BuildRequires:	pkgconfig(xpm)
 #BuildRequires: pkgconfig(webkit2gtk-4.1)
-BuildRequires:	pkgconfig(tree-sitter)
+BuildRequires:	pkgconfig(tree-sitter) >= 0.27
 BuildRequires:	texinfo
 
 Requires(post,postun):	update-alternatives
